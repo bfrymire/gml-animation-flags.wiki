@@ -1,5 +1,3 @@
-# Animation Flag
-
 ### `AnimationFlag(name, start, stop, speed)`
 
 **Constructor**
