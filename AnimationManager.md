@@ -1,5 +1,3 @@
-# Animation Manager
-
 `AnimationManager` is a constructor that holds `AnimationFlag` to designate the stop and start point of animations.
 
 ### `AnimationManager(name, sprite)`
