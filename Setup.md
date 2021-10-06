@@ -27,7 +27,7 @@ animator.run();
 **Draw Event:**
 
 ```js
-draw_sprite(animator.sprite, animator.get_active_flag().get());
+draw_sprite(animator.sprite, animator.get_active_flag().get(), x, y);
 ```
 
 
@@ -87,7 +87,7 @@ animator.run();
 ## 3. Draw Event
 
 ```js
-draw_sprite(animator.sprite, animator.get_active_flag().get());
+draw_sprite(animator.sprite, animator.get_active_flag().get(), x, y);
 ```
 
 ## 4. Clean Up Event
