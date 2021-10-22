@@ -1,11 +1,11 @@
 ## Overview
 
-There are 4 events *(1 being optional)* that need to take place in order to get Animation Flags working:
+There are 4 events that need to take place in order to get Animation Flags working:
 
 1. Create Event
 2. Step Event
 3. Draw Event
-4. Clean Up Event *(optional)*
+4. Clean Up Event
 
 **Create Event:**
 
@@ -77,6 +77,8 @@ An idle and run [`AnimationFlag`](https://github.com/bfrymire/gml-animation-flag
 ```js
 animator.set_flag("idle");
 ```
+
+By default, the `active_flag` for `AnimationManager` is `undefined`.
 
 ## 2. Step Event
 
