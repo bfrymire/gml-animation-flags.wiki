@@ -88,6 +88,12 @@ animator.run();
 
 ## 3. Draw Event
 
+Sprites are drawn using the methods of your choice. The `AnimationManager` will provide the `sprite_index` and `image_index` of the sprite to draw.
+
+`animator.sprite` will return the `sprite_index` of the `AnimationManager`.
+
+`animator.get_active_flag().get()` will return the `image_index` of the active flag.
+
 ```js
 draw_sprite(animator.sprite, animator.get_active_flag().get(), x, y);
 ```
@@ -98,6 +104,6 @@ draw_sprite(animator.sprite, animator.get_active_flag().get(), x, y);
 animator.destroy();
 ```
 
-Although it was mentioned earlier that the Clean Up Event is optional, the `AnimationManager` will cause memory leaks if not handled properly.
+`AnimationManager` will cause memory leaks if removal is not handled properly.
 
 The `flags` variable for `AnimationManager` is a [`DS Map`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Maps/DS_Maps.htm), which will persist in memory until destroyed. Running the `destroy()` method will destroy the `flags` data structure. This will cause the library to break, so only run it once you're done with the manager.
