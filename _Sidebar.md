@@ -1,0 +1,1 @@
+* [Home](https://github.com/bfrymire/gml-animation-flags/wiki)
