@@ -1,6 +1,6 @@
 `AnimationManager` is a constructor that holds `AnimationFlag` to designate the stop and start point of animations.
 
-### `AnimationManager(name, sprite)`
+### `AnimationManager(name, sprite, [use_delta_time=ANIMATION_FLAGS_DELTA_TIME])`
 
 **Constructor**
 
@@ -8,6 +8,7 @@
 |--|--|--|
 |`name`|string|Name of `AnimationManager`|
 |`sprite`|sprite_index|Sprite to use for animations|
+|`[use_delta_time]`|boolean|Whether child flags use delta time|
 
 Constructor that manages multiple animations on a single sprite through the use of `flags`. It's best to initialize the `AnimationManager` in the Create Event of the object that will be drawing the sprite.
 
@@ -18,6 +19,17 @@ Constructor that manages multiple animations on a single sprite through the use 
 ```js
 // init animation manager
 animator = new AnimationManager("Adventurer", spr_adventurer);
+```
+
+#### Using with Delta Time:
+
+`AnimationManager`'s optional parameter, `use_delta_time` will accept a boolean variable flagging whether or not the child `AnimationFlag`s will use delta time during their calculations or not. If no value is passed for `use_delta_time`, a default value of `ANIMATION_FLAGS_DELTA_TIME` will be passed. `ANIMATION_FLAGS_DELTA_TIME` by default is `false`.
+
+**Example:**
+
+```js
+// init animation manager with delta time
+animator = new AnimationManager("Adventurer", spr_adventurer, true);
 ```
 
 &nbsp;
@@ -247,6 +259,26 @@ animator = new AnimationManager("Adventurer", spr_adventurer);
 var sprite_name = animator.get_sprite_name();
 ```
 
+&nbsp;
+
+### `.set_delta_time`
+
+**Returns:** Struct, self
+
+|Name|Datatype|Purpose|
+|--|--|--|
+|`use_delta_time`|Boolean|Whether child flags use delta timing|
+
+Sets the `use_delta_time` variable, and returns `self`.
+
+**Example:**
+
+```js
+// init animation manager
+animator = new AnimationManager("Adventurer", spr_adventurer);
+// set animation manager to use delta time
+animator.set_delta_time(true);
+```
 
 &nbsp;
 
