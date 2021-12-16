@@ -78,7 +78,7 @@ An idle and run [`AnimationFlag`](https://github.com/bfrymire/gml-animation-flag
 animator.set_flag("idle");
 ```
 
-By default, the `active_flag` for `AnimationManager` is `undefined`.
+By default, the `active_flag` for `AnimationManager` is `undefined`, and must be set before use.
 
 ## 2. Step Event
 
