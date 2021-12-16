@@ -9,19 +9,17 @@
 |`stop`|real|Subimage index where the animation stops|
 |`speed`|real|Speed animation plays at, can also be negative|
 
-Constructor that marks beginning and end positions of an animation within a sprite. `AnimationFlag` has its own speed set individually upon creation. Since Animation Flags only works with frame-capped games, you can calculate an `AnimationFlag`'s Frames Per Second *(FPS)* as follows:
-
-```js
-AnimationFlag.speed * room_speed
-```
+Constructor that marks beginning and end positions of an animation within a sprite. `AnimationFlag` has its own speed set individually upon creation. `AnimationFlag`s can either calculate based on frame or by delta time. This option is set by the `parent` `AnimationManager` of the `AnimationFlag`.
 
 **Example:**
 
 ```js
-// init animation manager
+// init animation manager using 
 animator = new AnimationManager("Adventurer", spr_adventurer);
-// add flag for "attack_1" animation
-animator.add_flag(new AnimationFlag("attack_1", 0, 4, 0.15));
+// create flag for "attack_1" animation
+var _flag = new AnimationFlag("attack_1", 0, 4, 0.15);
+// add flag to animation manager
+animator.add_flag(_flag);
 ```
 
 &nbsp;
@@ -70,7 +68,9 @@ Sets `index` to `start` and returns `self`.
 |--|--|--|
 |None|||
 
-Runs flag making changes using the `speed` to the `index`. This method doesn't need to be called manually, it is called by the `parent` `AnimationManager.run` when it is the `active_flag`. If the `index` goes past either `start` or `stop`, depending on the sign of `speed`, the remainder of `index` will be wrapped around the indexes until it falls between them.
+Runs flag making changes using the `speed` to the `index`. This method doesn't need to be called manually, it is called by the `parent`, `AnimationManager.run()`, when it is the `active_flag`. If the `index` goes past either `start` or `stop`, depending on the sign of `speed`, the remainder of `index` will be wrapped around the indexes until it falls between them.
+
+The flag will use delta time for its calculations if it is set by the `AnimationManager` in `parent`.
 
 &nbsp;
 
