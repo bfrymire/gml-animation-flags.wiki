@@ -83,7 +83,7 @@ The flag will use delta time for its calculations if it is set by the `Animation
 |`number1`|real|Dividend of modulo operation|
 |`number2`|real|Divisor of modulo operation|
 
-Using the Euclidean Algorithm, returns the remainder of a division between `number1` and `number2`. The algorithm allows for the use of negative numbers, while modulo *(`mod`, `%`)* in GameMaker returns unexpected results. This algorithm is what handles an `AnimationFlag` to have a negative `speed`.
+Returns the remainder of a division between `number1` and `number2`. `__modulo__` allows for the use of negative numbers, while modulo *(`mod`, `%`)* in GameMaker returns unexpected results. This function is what handles an `AnimationFlag` having a negative `speed`.
 
 &nbsp;
 
