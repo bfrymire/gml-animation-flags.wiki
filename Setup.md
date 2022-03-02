@@ -106,4 +106,4 @@ animator.destroy();
 
 `AnimationManager` will cause memory leaks if removal is not handled properly.
 
-The `flags` variable for `AnimationManager` is a [`DS Map`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Maps/DS_Maps.htm), which will persist in memory until destroyed. Running the `destroy()` method will destroy the `flags` data structure. This will cause the library to break, so only run it once you're done with the manager.
+The `flags` variable for `AnimationManager` is a [`DS Map`](https://manual.yoyogames.com/GameMaker_Language/GML_Reference/Data_Structures/DS_Maps/DS_Maps.htm), which will persist in memory until destroyed. Running the `destroy()` method will destroy the `flags` data structure. This will cause the `AnimationManager` to break, so only run it once you're done with the manager.
