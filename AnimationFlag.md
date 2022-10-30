@@ -24,6 +24,8 @@ animator.add_flag(_flag);
 
 &nbsp;
 
+## Methods
+
 ### `.get_flag_diff()`
 
 **Returns:** Real, difference between `start` and `stop` indexes plus 1
