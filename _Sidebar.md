@@ -1,6 +1,6 @@
 * [Home](https://github.com/bfrymire/gml-animation-flags/wiki)
 * [Setup](https://github.com/bfrymire/gml-animation-flags/wiki/Setup)
-* [AnimationManager Methods](https://github.com/bfrymire/gml-animation-flags/wiki/AnimationManager)
+* [AnimationManager and Methods](https://github.com/bfrymire/gml-animation-flags/wiki/AnimationManager)
     *  [Methods](https://github.com/bfrymire/gml-animation-flags/wiki/AnimationManager#methods)
-* [AnimationFlag Methods](https://github.com/bfrymire/gml-animation-flags/wiki/AnimationFlag)
+* [AnimationFlag and Methods](https://github.com/bfrymire/gml-animation-flags/wiki/AnimationFlag)
     * [Methods](https://github.com/bfrymire/gml-animation-flags/wiki/AnimationFlag#methods)
