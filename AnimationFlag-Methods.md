@@ -87,7 +87,7 @@ Returns the remainder of a division between `number1` and `number2`. `__modulo__
 
 &nbsp;
 
-### `.repr()`
+### `.toString()`
 
 **Returns:** String, printable representation of `AnimationFlag`
 
@@ -95,4 +95,4 @@ Returns the remainder of a division between `number1` and `number2`. `__modulo__
 |--|--|--|
 |None|||
 
-Method used by the library to return a printable representation of the `AnimationFlag`. This method is strictly for debugging.
+Returns a printable representation of the `AnimationFlag` when wrapped by `string()`.

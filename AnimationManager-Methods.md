@@ -1,4 +1,4 @@
-`AnimationManager` is a constructor that holds `AnimationFlag` to designate the stop and start point of animations.
+`AnimationManager` is a light-weight object that holds `AnimationFlag(s)` to designate the stop and start point of animations within a single sprite.
 
 ### `AnimationManager(name, sprite, [use_delta_time=ANIMATION_FLAGS_DELTA_TIME])`
 
@@ -23,7 +23,7 @@ animator = new AnimationManager("Adventurer", spr_adventurer);
 
 #### Using with Delta Time:
 
-`AnimationManager`'s optional parameter, `use_delta_time` will accept a boolean variable flagging whether or not the child `AnimationFlag`s will use delta time during their calculations or not. If no value is passed for `use_delta_time`, a default value of `ANIMATION_FLAGS_DELTA_TIME` will be passed. `ANIMATION_FLAGS_DELTA_TIME` by default is `false`.
+`AnimationManager('s)` optional parameter, `use_delta_time` will accept a boolean variable flagging whether or not the child `AnimationFlag(s)` will use delta time during their calculations or not. If no value is passed for `use_delta_time`, a default value of `ANIMATION_FLAGS_DELTA_TIME` will be passed. `ANIMATION_FLAGS_DELTA_TIME` by default is `false`.
 
 **Example:**
 
@@ -318,7 +318,7 @@ Method used by the library to display information about the `AnimationManager` a
 
 &nbsp;
 
-### `.repr()`
+### `.toString()`
 
 **Returns:** String, printable representation of `AnimationManager`
 
@@ -326,4 +326,4 @@ Method used by the library to display information about the `AnimationManager` a
 |--|--|--|
 |None|||
 
-Method used by the library to return a printable representation of the `AnimationManager`. This method is strictly for debugging.
+Returns a printable representation of the `AnimationManager` when wrapped by `string()`.
