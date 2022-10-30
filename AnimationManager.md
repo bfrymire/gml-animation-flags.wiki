@@ -34,6 +34,8 @@ animator = new AnimationManager("Adventurer", spr_adventurer, true);
 
 &nbsp;
 
+## Methods
+
 ### `.add_flag(flag, [replace=false])`
 
 **Returns:** N/A (`undefined`)
