@@ -1,4 +1,4 @@
-# Animation Flags Wiki
+## Animation Flags Wiki
 
 Welcome to the Animation Flags wiki!
 
